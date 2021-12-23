@@ -1,1 +1,1 @@
-Welcome to the proyecto_final wiki!
+Aplicación creada como proyecto de grado, esta aplicación sirve para aprender el idioma inglés mientras el usuario juega, además, esta aplicación ajusta su dificulta en base al nivel de aprendizaje del usuario. 
