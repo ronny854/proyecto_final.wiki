@@ -1,1 +1,2 @@
 Aplicación creada como proyecto de grado, esta aplicación sirve para aprender el idioma inglés mientras el usuario juega, además, esta aplicación ajusta su dificulta en base al nivel de aprendizaje del usuario. 
+![](https://play-lh.googleusercontent.com/CXNsf6DZysndoJ1MWY1NhenuvCZcA9r5rg7kk6WSkMg4utV-kaWdlhSzqTZJz5iuRRU=w1559-h782-rw)
